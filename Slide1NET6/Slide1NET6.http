@@ -1,0 +1,6 @@
+@Slide1NET6_HostAddress = http://localhost:5069
+
+GET {{Slide1NET6_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
